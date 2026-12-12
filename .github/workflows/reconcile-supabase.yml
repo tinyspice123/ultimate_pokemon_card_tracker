@@ -33,9 +33,9 @@ jobs:
             /supabase/migrations/
             /supabase/production_schema_contract.sql
       - name: Install Supabase CLI
-        uses: supabase/setup-cli@9f97a8880aff8507123eac41a95501b846a3976f # main
+        uses: supabase/setup-cli@a812049ae31e1043fcd55a5e7c15baebce5b2772 # main
         with:
-          version: 3.0.0
+          version: 3.6.0
       - name: Verify the deployed baseline schema
         run: psql "$SUPABASE_DATABASE_URL" -X -v ON_ERROR_STOP=1 -f supabase/production_schema_contract.sql
       - name: Record verified dashboard-applied migrations
